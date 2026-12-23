@@ -1,0 +1,7 @@
+{
+  "type": "origins:active_self",
+  "entity_action": { "type": "origins:execute_command", "command": "godorigin beam" },
+  "cooldown": 45,
+  "hud_render": { "bar_index": 3 },
+  "key": { "key": "key.origins.primary_active", "continuous": false }
+}

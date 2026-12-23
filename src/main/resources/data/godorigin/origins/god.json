@@ -1,0 +1,6 @@
+{
+  "powers": ["godorigin:beam", "godorigin:ultimate", "godorigin:divinity"],
+  "icon": { "item": "minecraft:nether_star" },
+  "order": 100,
+  "impact": 3
+}

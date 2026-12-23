@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="godorigin"
+version="1.0.0"
+displayName="Origin: GOD"
+description='''Adds the GOD origin.'''
+
+[[dependencies.godorigin]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.godorigin]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.godorigin]]
+modId="origins"
+mandatory=true
+versionRange="[1,)"
+ordering="AFTER"
+side="BOTH"
